@@ -24,7 +24,7 @@ As a community resource, we accept
 
 ## Report an Issue
 
-Help us improve Data At Sea by reporting bugs, requesting features, or suggesting improvements. Choose the type of issue you want to report:
+Help us improve by reporting bugs, requesting features, or suggesting improvements. Choose the type of issue you want to report:
 
 ### 🔬 Request a New Tool
 Need a tool that doesn't exist yet? Want a tool modified to be more useful? Tell us what you need. The form will open with a structured template to help you describe your request.
