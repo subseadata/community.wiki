@@ -15,7 +15,7 @@ This is a community-driven resource for anyone who works along the subsea data l
 
 # Contributing
 
-First off, thank you for for cosidering contributing to the Subsea Data Collective. It's people like you that make this tool thrive!
+First off, thank you for considering contributing to the Subsea Data Collective. It's people like you that make this tool thrive!
 
 As a community resource, we accept
 * Links to external resources, repositories, and tools
