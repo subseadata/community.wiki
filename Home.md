@@ -24,6 +24,8 @@ As a community resource, we accept
 - Code snippets to add to our library of useful tools
 - Documentation, changes, and suggestions for the wiki
 
+If you work with a tool you have developed but are not interested in maintaining, consider opening a discussion about the tool. Subsea Data Collective is interested in hosting, maintaining, and helping you share tools with the community.
+
 ## Report an Issue
 
 Help us improve by reporting bugs, requesting features, or suggesting improvements. Choose the type of issue you want to report:
