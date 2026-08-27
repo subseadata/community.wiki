@@ -7,7 +7,8 @@ This is a community-driven resource for anyone who works along the subsea data l
 # Announcements
 
 | Date (YYYY-mm-dd) |                                                                                                                                                                                                                                                                                                    |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| --- | --- |
+| 2026-08-25        | Workshop Report **[Navigating the Data Deluge: A Collaborative Vision for a Unified Subsea Data Ecosystem](https://tos.org/oceanography/article/navigating-the-data-deluge-a-collaborative-vision-for-a-unified-subsea-data-ecosystem)** published in *Oceanography* |
 | 2025-11-19        | Poster on Outcomes of the workshop convened in Victoria, CA 2025 will be at AGU **[Strengthening the Data Lifecycle at Sea: Community Strategies for Usable, Shareable, and Impactful Submersible Data](https://agu.confex.com/agu/agu25/meetingapp.cgi/Paper/1986956)** on Friday Dec. 19th, 2025 |
 | 2025-11-15        | Subsea Data Collective created                                                                                                                                                                                                                                                                     |
 |                   |                                                                                                                                                                                                                                                                                                    |
